@@ -1,0 +1,48 @@
+RELATÓRIO DE CONTRIBUIÇÕES E INTERAÇÃO COM INTELIGÊNCIA ARTIFICIAL
+Projeto: Sistema de Lógica Proposicional – Questão 1
+
+ - Contribuições da Inteligência Artificial (ChatGPT)
+
+A IA contribuiu com sugestões para a organização e implementação do
+sistema. Durante a interação, ajudou a avaliar a linguagem de
+programação a ser utilizada e apresentou a possibilidade de desenvolver
+a solução em Python, em vez de manter a implementação inicialmente
+considerada em C.
+
+Após a escolha de Python, a IA elaborou o código do programa e auxiliou
+na implementação das funcionalidades necessárias:
+
+-   Leitura e interpretação de fórmulas da lógica proposicional;
+-   Utilização dos conectivos de negação (~), conjunção (&), disjunção
+    (v), implicação (->) e bicondicional (<->);
+-   Avaliação de sentenças e geração de tabelas-verdade;
+-   Verificação de equivalência lógica por método algébrico e por
+    tabela-verdade;
+-   Conversão de sentenças para Forma Normal Conjuntiva (FNC);
+-   Conversão de sentenças para Forma Normal Disjuntiva (FND);
+-   Verificação de satisfatibilidade por meio de um procedimento de
+    busca inspirado em SAT solvers.
+
+A IA também explicou as saídas apresentadas pelo programa e comparou os
+resultados obtidos com os resultados logicamente esperados.
+
+- Contribuições do estudante
+
+O estudante participou ativamente das decisões e da validação do
+sistema. Suas contribuições incluíram:
+
+-   Participação na escolha da linguagem de programação, decidindo
+    utilizar Python;
+-   Definição de que os testes seriam baseados em sentenças e exemplos
+    da Lista 1 de Lógica;
+-   Escolha das questões e fórmulas utilizadas para testar as
+    funcionalidades do programa;
+-   Execução dos testes e conferência das respostas apresentadas;
+-   Comunicação dos resultados à IA, permitindo analisar se as saídas
+    estavam corretas;
+-   Acompanhamento das explicações sobre as transformações em FNC e FND
+    e sobre a verificação de satisfatibilidade.
+
+Assim, o estudante participou da definição da solução, selecionou os
+exemplos de validação e acompanhou a verificação do comportamento do
+programa.
