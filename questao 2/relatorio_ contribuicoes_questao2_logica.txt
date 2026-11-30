@@ -1,0 +1,20 @@
+RELATÓRIO DE CONTRIBUIÇÕES E INTERAÇÃO COM INTELIGÊNCIA ARTIFICIAL
+Projeto: Sistema de Lógica Proposicional – Questão 2
+
+- Contribuição da Inteligência Artificial (ChatGPT)
+
+A IA auxiliou no desenvolvimento do programa em Python para atender às três partes da Questão 2. Participou da elaboração da estrutura do código e da implementação das funcionalidades de tradução de argumentos da linguagem natural para a lógica proposicional, verificação de validade por dedução natural e verificação por consequência lógica, utilizando os dois teoremas apresentados em aula.
+
+Também ajudou a identificar e corrigir problemas no código, ajustar a interpretação dos requisitos do enunciado e modificar a implementação quando os testes mostraram que uma funcionalidade não atendia ao objetivo solicitado. Na parte de tradução, por exemplo, foi necessário rever a abordagem inicial para que o programa recebesse frases em português e gerasse automaticamente suas representações simbólicas, sem exigir que o usuário digitasse as fórmulas.
+
+
+
+- Contribuição do estudante
+
+Minha contribuição para o desenvolvimento do programa ocorreu principalmente durante a etapa de testes e avaliação do funcionamento. Executei o programa, inseri diferentes entradas e comparei os resultados apresentados com os resultados esperados.
+
+Durante esse processo, identifiquei erros e inconsistências, informei quando determinadas saídas não correspondiam ao esperado e ajudei a localizar problemas que precisavam ser corrigidos. Também percebi interpretações equivocadas do enunciado, especialmente na parte de tradução: o objetivo era que o próprio programa recebesse um argumento em linguagem natural e gerasse sua representação na lógica proposicional, e não que o usuário informasse manualmente as fórmulas simbólicas.
+
+Ao apontar essas diferenças, solicitei ajustes na implementação e continuei realizando testes para verificar se as correções funcionavam. Também conferi se as opções de dedução natural e consequência lógica apresentavam os resultados esperados.
+
+Assim, minha participação foi importante para avaliar o programa na prática, identificar falhas, esclarecer o que o enunciado realmente solicitava e orientar as correções necessárias até que as funcionalidades apresentassem os resultados esperados nos testes realizados.
